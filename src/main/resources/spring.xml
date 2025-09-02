@@ -1,0 +1,24 @@
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Setter Injection -->
+<!--    <bean id="Dev1" class="org.gevindusaved.Dev">-->
+<!--    <property name="age" value="12"/>-->
+<!--        <constructor-arg value="14" />-->
+<!--    </bean>-->
+<!--    <bean id="Dev" class="org.gevindusaved.Dev">-->
+<!--&lt;!&ndash;        <property name="laptop" ref="Lap1"/>&ndash;&gt;-->
+<!--            <constructor-arg ref="Lap1"/>-->
+<!--    </bean>-->
+<!--    <bean id="Lap1" class="org.gevindusaved.Laptop"></bean>-->
+    <bean id="dev" class="org.gevindusaved.Dev" autowire="byType">
+<!--        <property name="comp" ref="Desk1"/>-->
+    </bean>
+<!--    <bean id="Lap1" class="org.gevindusaved.Laptop"></bean>-->
+    <bean id="comp" class="org.gevindusaved.Laptop" primary="true"></bean>
+    <bean id="comp1" class="org.gevindusaved.Desktop"></bean>
+
+</beans>
